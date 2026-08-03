@@ -64,7 +64,7 @@ threading.Thread(target=run_server, daemon=True).start()
 
 BOT_TOKEN = os.environ.get(
     "BOT_TOKEN",
-    "8912157146:AAEjdIl3Dy36mey4GJenjrCypNOq9TLSK4o"
+    "8859110736:AAGIijExOaOwbrU57tX0GaR_fjjh7ep7HmA"
 )
 
 ADMIN_CHAT_ID = 8582190375
